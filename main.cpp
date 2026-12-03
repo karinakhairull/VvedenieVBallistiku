@@ -1,5 +1,6 @@
 #include <cmath>
 #include <cstdio>
+#include <Eigen/Dense>
 
 const double PI = 3.14159265358979323846;
 
